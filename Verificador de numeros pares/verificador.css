@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body {
+  background-color: #FFF8EC;
+  font-family: 'Inter', sans-serif;
+}
+
+.verificador-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  width: 340px;
+  box-shadow: 0 8px 24px rgba(59, 36, 23, 0.10);
+}
+
+.btn-verificar {
+  background-color: #D98C2B;
+  color: #FFFFFF;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+}
+.btn-verificar:hover {
+  background-color: #B8721E;
+  color: #FFFFFF;
+}
+
+.resultado-box {
+  background-color: #fff5e1;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #e0976d;
+}

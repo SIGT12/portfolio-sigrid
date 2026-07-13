@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación del Clima</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #ffdb88;
+        }
+        
+        .project-card {
+            background-color: #fff8df;
+            border-radius: 16px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 400px;
+        } 
+        .project-card-top {
+            background-color: #ffc252;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 6px;
+        }
+        .dot-coral { background-color: #493000; }
+        .dot-yellow { background-color: #a56300; }
+        .dot-teal { background-color: #ffd152; }
+        
+       
+        .clima-info {
+            transition: all 0.3s ease;
+        }
+        .icono-clima {
+            font-size: 4.5rem;
+        }
+
+        .floating-logo {
+    position: fixed;
+    right: 1.4rem;
+    bottom: 1.4rem;
+    width: 68px;
+    height: auto;
+    z-index: 1040;
+    opacity: 0.94;
+    filter: drop-shadow(0 6px 14px rgba(59, 36, 23, 0.28));
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    pointer-events: none;
+}
+@media (max-width: 575.98px) {
+  .floating-logo {
+    width: 50px;
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+
+    </style>
+</head>
+<body class="d-flex align-items-center justify-content-center vh-100">
+
+    <div class="project-card">
+        <div class="project-card-top d-flex align-items-center">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+            <small class="text-muted ms-2 fw-bold">Buscador de clima-temperatura</small>
+        </div>
+
+        <div class="p-4">
+            <div class="input-group mb-4">
+                <input type="text" id="input-ciudad" class="form-control" placeholder="Escribe una ciudad... (ej: Asunción)">
+                <button class="btn btn-warning" type="button" id="btn-buscar">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+
+            <div id="contenedor-clima" class="text-center clima-info d-none">
+                <h2 id="ciudad-nombre" class="fw-bold m-0">Ciudad</h2>
+                <p id="clima-descripcion" class="text-muted text-capitalize mb-3">Despejado</p>
+                
+                <div class="my-3 text-primary">
+                    <i id="clima-icono" class="bi bi-cloud-sun-fill icono-clima"></i>
+                </div>
+
+                <h1 id="clima-temperatura" class="display-4 fw-bold mb-4">24°C</h1>
+
+                <div class="row g-2 pt-3 border-top">
+                    <div class="col-6 text-start">
+                        <small class="text-muted d-block"><i class="bi bi-moisture"></i> Humedad</small>
+                        <span id="clima-humedad" class="fw-bold">65%</span>
+                    </div>
+                    <div class="col-6 text-end">
+                        <small class="text-muted d-block"><i class="bi bi-wind"></i> Viento</small>
+                        <span id="clima-viento" class="fw-bold">12 km/h</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="estado-mensaje" class="text-center text-muted py-4">
+                <i class="bi bi-geo-alt fs-2 d-block mb-2"></i>
+                Ingresa una ciudad para ver el clima actual.
+            </div>
+
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+    <img src="file.png" alt="Logo de Sigrid Troxler" class="floating-logo">
+
+</body>
+</html>

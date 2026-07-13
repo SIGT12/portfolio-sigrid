@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sigrid Troxler · Portafolio</title>
+  <meta name="description" content="Portafolio personal de Sigrid Troxler, estudiante de Ingeniería en Sistemas.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+
+  
+  <link rel="icon" href="data:,">
+</head>
+<body>
+
+ 
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        
+        <img src="assets/file2.png" alt="Logo" class="navbar-logo">
+        <span>Mí <span class="text-accent-coral">Portafolio</span> </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2 text-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2">
+            <button id="themeToggle" class="btn btn-theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro">
+              <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <header id="inicio" class="hero">
+    <div class="hero-status-bar">
+      <div class="container d-flex justify-content-end flex-wrap gap-22">
+        <div class="status-pill">
+          <span class="status-pill-label">estado</span>
+          <span class="pulse-dot"></span>
+          <span class="status-pill-value">en línea</span>
+        </div>
+        <div class="status-pill">
+          <span class="status-pill-label">hora local</span>
+          <span class="status-pill-value" id="liveClock">--:--:--</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-9">
+          <h1 class="hero-title">
+            Hola, soy <span class="text-accent-coral">Sigrid</span><br>
+            construyo <span class="text-accent-teal">sistemas</span> que funcionan.
+          </h1>
+          <p id="greeting" class="hero-lead">Bienvenido/a a mi portafolio.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#proyectos" class="btn btn-accent-coral btn-lg">Ver proyectos</a>
+            <a href="#contacto" class="btn btn-outline-dark btn-lg">Contactarme</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="sobre-mi" class="section reveal">
+    <div class="container text-center">
+      <h2 class="section-title mb-5">Sobre <span class="text-accent-coral"> mí</span></h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="about-card">
+            <p>
+              Soy Sigrid Troxler, estudiante de <strong>Ingeniería en Informática de la Universidad del Norte</strong>.
+              Me interesa entender cómo se arma un sistema de punta a punta: desde la lógica que
+              resuelve un problema hasta la interfaz con la que una persona lo termina usando.
+            </p>
+            <p>
+              Todavía estoy construyendo mi camino como <strong>desarrolladora</strong>, y este portafolio es una pequeña parte de lo que
+              puedo hacer y de lo que puedo mejorar a futuro.
+        
+            </p>
+            <div class="row row-cols-2 row-cols-sm-4 g-3 mt-2">
+              <div class="col">
+                <div class="mini-stat">
+                  <span class="mini-stat-number">5°</span>
+                  <span class="mini-stat-label">Semestre</span>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mini-stat">
+                  <span class="mini-stat-number">Programacion III</span>
+                  <span class="mini-stat-label">Materia</span>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mini-stat">
+                  <span class="mini-stat-number">3°</span>
+                  <span class="mini-stat-label">Curso</span>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mini-stat">
+                  <span class="mini-stat-number">UNINORTE</span>
+                  <span class="mini-stat-label">Universidad del Norte</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="habilidades" class="section section-alt reveal">
+    
+    <div class="container">
+    
+      <h2 class="section-title mb-5"><center><span class="text-accent-coral">Habilidades</span></center></h2>
+
+      <div class="row g-4 reveal-stagger justify-content-center">
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-html5-plain skill-logo"></i>
+            <span class="skill-name">HTML</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-bootstrap-plain skill-logo"></i>
+            <span class="skill-name">Bootstrap</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-javascript-plain skill-logo"></i>
+            <span class="skill-name">JavaScript</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-python-plain skill-logo"></i>
+            <span class="skill-name">Python</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-cplusplus-plain skill-logo"></i>
+            <span class="skill-name">C++</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card skill-card-logo">
+            <i class="devicon-c-plain skill-logo"></i>
+            <span class="skill-name">C</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    
+  </section>
+
+ 
+  <section id="proyectos" class="section reveal">
+  <div class="container">
+    <h2 class="section-title mb-5">Mis <span class="text-accent-teal">proyectos</span></h2>
+
+    <div class="row g-4 reveal-stagger">
+      <!-- calculadora -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-calculator"></i></div>
+          <h3 class="project-title">Calculadora Web</h3>
+          <p class="project-desc">
+            Calculadora funcional hecha con HTML, CSS y JavaScript puro. Permite operaciones
+            básicas con una interfaz simple y manejo de eventos del DOM.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <a href="calculadora/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+      <!-- blog de notas -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-journal-text"></i></div>
+          <h3 class="project-title">Blog de notas</h3>
+          <p class="project-desc">
+            Blog de notas funcional hecha con HTML y Bootstrap. Permite guardar notas y archivarlas en
+            la pagina.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <a href="blog-de-notas/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+      <!-- calculadora de imc -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-calculator"></i></div>
+          <h3 class="project-title">Calculadora de IMC</h3>
+          <p class="project-desc">
+            Calculadora de indice de masa corpotal hecha con HTML y bootstrap. Permite calcular
+            el imc junto con la clasificación de este.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <a href="calculadora de imc/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+      <!--Paleta de colores RGB-->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-palette-fill"></i></div>
+          <h3 class="project-title">Paleta de colores Rgb</h3>
+          <p class="project-desc">
+           Un generador y herramienta para elegir colores en la paleta RGB.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <a href="paleta de colores/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+      <!--Aplicacion del clima-->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-cloud-sun-fill"></i></div>
+          <h3 class="project-title">Aplicacion del clima</h3>
+          <p class="project-desc">
+           Una pagina que simula un buscador de temperatura/clima de distintas ciudades del
+           Paraguay.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">JavaScript</span>
+
+          </div>
+          <a href="clima/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+      <!--Verificador de numeros par e impar-->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="dot dot-coral"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-teal"></span>
+          </div>
+          <div class="project-icon"><i class="bi bi-calculator-fill"></i></div>
+          <h3 class="project-title">Verificador de números pares</h3>
+          <p class="project-desc">
+            Una pagina con el mero proposito de verificar si un numero es par o impar.
+          </p>
+          <div class="d-flex gap-2 flex-wrap mb-3">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">javascript</span>
+
+          </div>
+          <a href="Verificador de numeros pares/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent-coral w-100">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ver
+          </a>
+        </div>
+      </div>
+
+    </div> 
+  </div>
+</section>
+  
+  <section id="contacto" class="section section-alt reveal">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5">
+          <h2 class="section-title"><span class="text-accent-violet">Contacto</span></h2>
+          <p class="mt-3 text-accent-coral">
+            ¿Tenés una propuesta, una idea o simplemente querés conectar? Escribime por acá o
+            por cualquiera de mis redes sociales.
+          </p>
+          <div class="d-flex flex-column gap-3 mt-4">
+            <a href="mailto:sigridtroxler12@gmail.com" class="contact-link">
+              <i class="bi bi-envelope-fill"></i> sigridtroxler@gmail.com
+            </a>
+            <a href="https://github.com/SIGT12" class="contact-link">
+              <i class="bi bi-github"></i> SIGT12
+            </a>
+            <a href="https://www.linkedin.com/in/sigrid-troxler-3bab063b8/" class="contact-link">
+              <i class="bi bi-linkedin"></i> Sigrid Troxler
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form id="contactForm" class="contact-form needs-validation" novalidate action="https://formspree.io/f/mgojgvep" method="POST">
+            <div class="row g-3">
+              <div class="col-12">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" required minlength="2">
+                <div class="invalid-feedback">Contame tu nombre (al menos 2 caracteres).</div>
+              </div>
+              <div class="col-12">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+                <div class="invalid-feedback">Ingresá un correo electrónico válido.</div>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required minlength="10"></textarea>
+                <div class="invalid-feedback">Tu mensaje debe tener al menos 10 caracteres.</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-accent-coral btn-lg w-100">
+                  <i class="bi bi-send-fill me-1"></i> Enviar mensaje
+                </button>
+              </div>
+              <div class="col-12">
+                <div id="formSuccess" class="alert alert-success d-none mt-2" role="alert">
+                  <i class="bi bi-check-circle-fill me-1"></i>
+                  ¡Gracias por tu mensaje ♥! 
+                  
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container text-center">
+      <p class="mb-1">Hecho con <i class="bi bi-heart-fill text-accent-coral"></i> por Sigrid Troxler</p>
+      <p class="text-muted small mb-0" id="footerYear"></p>
+    </div>
+  </footer>
+
+  
+  <img src="assets/file.png" alt="Logo de Sigrid Troxler" class="floating-logo">
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="js/script.js"></script>
+</body>
+</html>
